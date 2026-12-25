@@ -32,7 +32,7 @@ section.band-s{border-top:1px solid var(--line);padding-block:60px}
 h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch}
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 36px;margin-top:34px}
 .features>div{min-width:0}h3{font-size:21px;margin-bottom:8px}.features p{margin:0;color:var(--muted);font-size:16px}
-.shot{margin-top:36px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.shot{margin-top:36px;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#f3f3f3;padding:clamp(8px,1.6vw,20px)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}.pair>div{min-width:0}
 ul.plain{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}ul.plain li{padding-left:22px;position:relative}ul.plain li:before{content:"";position:absolute;left:0;top:.72em;width:10px;height:2px;background:var(--amber)}
 .keys{font-family:var(--mono);font-size:14px;width:100%;border-collapse:collapse;margin-top:20px}.keys td{padding:8px 12px 8px 0;border-top:1px solid var(--line);vertical-align:top}.keys td:first-child{color:var(--amber);white-space:nowrap}.keys td+td{font-family:var(--body);font-size:15px;color:var(--muted)}
@@ -45,3 +45,4 @@ footer{border-top:1px solid var(--line);padding-block:30px;font-size:15px;color:
 @media (max-width:520px){.features{grid-template-columns:1fr}}
 .trynote{margin:10px 0 0;font-size:15px;opacity:.85}
 .proof-clip{margin:24px 0}.proof-clip video{width:100%;height:auto;border-radius:12px;display:block}.proof-clip figcaption{font-size:14px;opacity:.8;margin-top:8px}
+@media (max-width:620px){.shot{overflow-x:auto}.shot img{width:760px;max-width:none}}
